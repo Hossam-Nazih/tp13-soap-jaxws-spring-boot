@@ -4,6 +4,14 @@
 
 ![01-services-list.png](screenshots/01-services-list.png)
 
+![10-soapui-projet.png](screenshots/10-soapui-projet.png)
+
+![11-soapui-getComptes.png](screenshots/11-soapui-getComptes.png)
+
+![12-soapui-getCompteById.png](screenshots/12-soapui-getCompteById.png)
+
+![13-soapui-createCompte.png](screenshots/13-soapui-createCompte.png)
+
 ![02-getComptes.png](screenshots/02-getComptes.png)
 
 ![03-getCompteById.png](screenshots/03-getCompteById.png)
